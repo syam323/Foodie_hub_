@@ -1,0 +1,49 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+ENV/
+
+# Python cache & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+pip-wheel-metadata/
+.mypy_cache/
+.ruff_cache/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Flask & local databases
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded files
+uploads/
+static/uploads/
+
+# Logs & editor backups
+*.log
+*.save
+*.bak
+*.orig
+*.swp
+*~
+
+# IDE and editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

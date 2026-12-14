@@ -1,0 +1,45 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+instance/
+
+# Databases & local uploads
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+static/uploads/
+
+# Node & Vite
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Logs & editor backups
+*.log
+*.save
+*.bak
+*.orig
+*.swp
+*~
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
